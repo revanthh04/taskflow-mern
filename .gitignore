@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+logs/
+.env
+*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Docker
+*.log
